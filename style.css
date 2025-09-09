@@ -1,0 +1,50 @@
+    p {
+      font-size: 40px;
+      text-align: center;
+    }
+
+    .flexemrow {
+      display: flex;
+      flex-direction: row;
+      justify-content: space-around;
+      align-items: center;
+      background: #e0e0e0;
+      border: 2px solid;
+      padding: 20px;
+      margin-bottom: 40px;
+    }
+
+    .flexemcolumn {
+      display: flex;
+      flex-direction: column;
+      justify-content: space-around;
+      align-items: center;
+      background: #e0e0e0;
+      border: 2px solid;
+      padding: 20px;
+      height: 250px;
+    }
+
+    .item {
+      width: 100px;
+      height: 100px;
+      background: #5E98F1;
+      position: relative;
+      margin-top: 10px;
+      border-radius: 10%;
+      display: flex;
+      justify-content: center;
+      align-items: center;
+      font-size: 30px;
+      animation-name: mexer;
+      animation-duration: 5s;
+      animation-timing-function: linear;
+      animation-iteration-count: infinite;
+    }
+    @keyframes mexer {
+  0%   { left: -150px;   background: red; }
+  25%  { left: 50px; background: orange; }
+  50%  { left: 250px; background: yellow; }
+  75%  { left: 50px; background: orange; }
+  100% { left: -150px;   background: red; }
+}
